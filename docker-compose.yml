@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  flask-app:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./students.json:/app/students.json
+    container_name: flask-students-api

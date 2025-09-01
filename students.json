@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "2025001",
+    "name": "Fernando",
+    "surname": "Ruiz",
+    "major": "Biología",
+    "DOB": "2001-08-07",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-2",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025002",
+    "name": "Monica",
+    "surname": "Guerrero",
+    "major": "Psicología",
+    "DOB": "2002-06-28",
+    "faculty": "Ciencias Sociales",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-1",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "11:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025003",
+    "name": "Esperanza",
+    "surname": "Espinosa",
+    "major": "Física",
+    "DOB": "2001-07-17",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-1",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025004",
+    "name": "Sofia",
+    "surname": "Morales",
+    "major": "Biología",
+    "DOB": "1999-01-12",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-2",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025005",
+    "name": "Beatriz",
+    "surname": "Guerrero",
+    "major": "Ingeniería Electrónica",
+    "DOB": "2000-07-24",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "SEN301",
+        "group": "G-2",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "ELE101",
+        "group": "G-3",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "CIR201",
+        "group": "G-2",
+        "name": "Circuitos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "09:00"
+        }
+      },
+      {
+        "identifier": "CON401",
+        "group": "G-3",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025006",
+    "name": "Manuel",
+    "surname": "Cano",
+    "major": "Derecho",
+    "DOB": "2003-04-24",
+    "faculty": "Derecho",
+    "subjects": [
+      {
+        "identifier": "LAB401",
+        "group": "G-2",
+        "name": "Derecho Laboral",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "CON101",
+        "group": "G-3",
+        "name": "Derecho Constitucional",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "PEN301",
+        "group": "G-3",
+        "name": "Derecho Penal",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "CIV201",
+        "group": "G-2",
+        "name": "Derecho Civil",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025007",
+    "name": "Jaime",
+    "surname": "Ruiz",
+    "major": "Medicina",
+    "DOB": "2000-03-29",
+    "faculty": "Medicina",
+    "subjects": [
+      {
+        "identifier": "FAR401",
+        "group": "G-2",
+        "name": "Farmacología",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "FIS201",
+        "group": "G-1",
+        "name": "Fisiología",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "PAT301",
+        "group": "G-2",
+        "name": "Patología",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      },
+      {
+        "identifier": "ANA101",
+        "group": "G-1",
+        "name": "Anatomía",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025008",
+    "name": "Rosa",
+    "surname": "Fuentes",
+    "major": "Contaduría",
+    "DOB": "2003-04-11",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "09:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-1",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025009",
+    "name": "Carmen",
+    "surname": "Ruiz",
+    "major": "Física",
+    "DOB": "1999-03-16",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-1",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025010",
+    "name": "Amparo",
+    "surname": "Gonzalez",
+    "major": "Medicina",
+    "DOB": "2004-03-28",
+    "faculty": "Medicina",
+    "subjects": [
+      {
+        "identifier": "PAT301",
+        "group": "G-2",
+        "name": "Patología",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "FIS201",
+        "group": "G-1",
+        "name": "Fisiología",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "FAR401",
+        "group": "G-2",
+        "name": "Farmacología",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025011",
+    "name": "Laura",
+    "surname": "Leon",
+    "major": "Ingeniería Electrónica",
+    "DOB": "2002-12-28",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "SEN301",
+        "group": "G-3",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "ELE101",
+        "group": "G-2",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025012",
+    "name": "Eduardo",
+    "surname": "Reyes",
+    "major": "Ingeniería Industrial",
+    "DOB": "2000-01-12",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "08:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025013",
+    "name": "Enrique",
+    "surname": "Castillo",
+    "major": "Ingeniería de Sistemas",
+    "DOB": "2000-05-16",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-2",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-1",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-1",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025014",
+    "name": "Soledad",
+    "surname": "Gomez",
+    "major": "Administración",
+    "DOB": "2002-09-23",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "09:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "13:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025015",
+    "name": "Nuria",
+    "surname": "Alvarez",
+    "major": "Contaduría",
+    "DOB": "2005-08-13",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025016",
+    "name": "Sergio",
+    "surname": "Campos",
+    "major": "Administración",
+    "DOB": "2002-08-15",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025017",
+    "name": "Lucia",
+    "surname": "Dominguez",
+    "major": "Biología",
+    "DOB": "2005-03-06",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025018",
+    "name": "Ana",
+    "surname": "Garcia",
+    "major": "Biología",
+    "DOB": "2004-05-31",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "17:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025019",
+    "name": "Carlos",
+    "surname": "Romero",
+    "major": "Psicología",
+    "DOB": "2001-09-14",
+    "faculty": "Ciencias Sociales",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025020",
+    "name": "Miguel",
+    "surname": "Nieto",
+    "major": "Administración",
+    "DOB": "2000-12-30",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025021",
+    "name": "Luis",
+    "surname": "Ramos",
+    "major": "Química",
+    "DOB": "2005-09-13",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-1",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-1",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025022",
+    "name": "Beatriz",
+    "surname": "Dominguez",
+    "major": "Medicina",
+    "DOB": "1999-07-04",
+    "faculty": "Medicina",
+    "subjects": [
+      {
+        "identifier": "PAT301",
+        "group": "G-3",
+        "name": "Patología",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "FIS201",
+        "group": "G-3",
+        "name": "Fisiología",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "13:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025023",
+    "name": "Carmen",
+    "surname": "Rodriguez",
+    "major": "Ingeniería de Sistemas",
+    "DOB": "2003-02-02",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025024",
+    "name": "Lucia",
+    "surname": "Nieto",
+    "major": "Psicología",
+    "DOB": "2000-01-25",
+    "faculty": "Ciencias Sociales",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025025",
+    "name": "Arturo",
+    "surname": "Alvarez",
+    "major": "Ingeniería Electrónica",
+    "DOB": "1999-01-01",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "ELE101",
+        "group": "G-3",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "CON401",
+        "group": "G-3",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "SEN301",
+        "group": "G-1",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025026",
+    "name": "Roberto",
+    "surname": "Torres",
+    "major": "Derecho",
+    "DOB": "2002-09-13",
+    "faculty": "Derecho",
+    "subjects": [
+      {
+        "identifier": "PEN301",
+        "group": "G-3",
+        "name": "Derecho Penal",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "CIV201",
+        "group": "G-2",
+        "name": "Derecho Civil",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "CON101",
+        "group": "G-3",
+        "name": "Derecho Constitucional",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "LAB401",
+        "group": "G-3",
+        "name": "Derecho Laboral",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025027",
+    "name": "Teresa",
+    "surname": "Sanchez",
+    "major": "Ingeniería Electrónica",
+    "DOB": "2004-10-30",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "CIR201",
+        "group": "G-3",
+        "name": "Circuitos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "SEN301",
+        "group": "G-1",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "CON401",
+        "group": "G-3",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025028",
+    "name": "Cristina",
+    "surname": "Herrera",
+    "major": "Ingeniería Industrial",
+    "DOB": "2002-11-03",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-1",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025029",
+    "name": "Sofia",
+    "surname": "Cortes",
+    "major": "Administración",
+    "DOB": "1999-08-23",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025030",
+    "name": "Beatriz",
+    "surname": "Santos",
+    "major": "Diseño Gráfico",
+    "DOB": "2003-04-09",
+    "faculty": "Artes",
+    "subjects": [
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "09:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025031",
+    "name": "Esperanza",
+    "surname": "Dominguez",
+    "major": "Ingeniería Industrial",
+    "DOB": "2004-03-02",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-2",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025032",
+    "name": "Fernando",
+    "surname": "Carrasco",
+    "major": "Física",
+    "DOB": "2000-10-26",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-1",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025033",
+    "name": "Eduardo",
+    "surname": "Pascual",
+    "major": "Ingeniería Electrónica",
+    "DOB": "2005-04-14",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "ELE101",
+        "group": "G-3",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "SEN301",
+        "group": "G-3",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "CON401",
+        "group": "G-2",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "CIR201",
+        "group": "G-1",
+        "name": "Circuitos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025034",
+    "name": "Eduardo",
+    "surname": "Castillo",
+    "major": "Ingeniería Electrónica",
+    "DOB": "2000-08-15",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "CIR201",
+        "group": "G-3",
+        "name": "Circuitos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "ELE101",
+        "group": "G-1",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "SEN301",
+        "group": "G-1",
+        "name": "Sensores",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "09:00"
+        }
+      },
+      {
+        "identifier": "CON401",
+        "group": "G-1",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025035",
+    "name": "Consuelo",
+    "surname": "Fuentes",
+    "major": "Ingeniería Civil",
+    "DOB": "2001-01-11",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-1",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025036",
+    "name": "Alberto",
+    "surname": "Herrera",
+    "major": "Arquitectura",
+    "DOB": "1999-03-31",
+    "faculty": "Arquitectura",
+    "subjects": [
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025037",
+    "name": "Carmen",
+    "surname": "Marin",
+    "major": "Química",
+    "DOB": "2002-11-01",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "08:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025038",
+    "name": "Antonio",
+    "surname": "Carrasco",
+    "major": "Química",
+    "DOB": "2002-08-12",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "09:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025039",
+    "name": "Daniel",
+    "surname": "Ramos",
+    "major": "Contaduría",
+    "DOB": "2004-12-07",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "19:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025040",
+    "name": "Pedro",
+    "surname": "Vega",
+    "major": "Administración",
+    "DOB": "2003-03-23",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "16:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025041",
+    "name": "Daniel",
+    "surname": "Cano",
+    "major": "Administración",
+    "DOB": "2001-11-26",
+    "faculty": "Ciencias Económicas",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-1",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025042",
+    "name": "Enrique",
+    "surname": "Herrera",
+    "major": "Diseño Gráfico",
+    "DOB": "1999-04-28",
+    "faculty": "Artes",
+    "subjects": [
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025043",
+    "name": "Maria",
+    "surname": "Nieto",
+    "major": "Matemáticas",
+    "DOB": "1999-07-01",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "ANA401",
+        "group": "G-1",
+        "name": "Análisis Matemático",
+        "schedule": {
+          "startTime": "08:00",
+          "endTime": "09:00"
+        }
+      },
+      {
+        "identifier": "CAL101",
+        "group": "G-2",
+        "name": "Cálculo I",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "ALG201",
+        "group": "G-1",
+        "name": "Álgebra Lineal",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "11:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025044",
+    "name": "Pilar",
+    "surname": "Ramos",
+    "major": "Física",
+    "DOB": "1999-07-26",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-3",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025045",
+    "name": "Carmen",
+    "surname": "Santos",
+    "major": "Ingeniería Electrónica",
+    "DOB": "1999-01-09",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "CON401",
+        "group": "G-3",
+        "name": "Control Automático",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "CIR201",
+        "group": "G-2",
+        "name": "Circuitos",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "ELE101",
+        "group": "G-3",
+        "name": "Electrónica Básica",
+        "schedule": {
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025046",
+    "name": "Antonio",
+    "surname": "Flores",
+    "major": "Ingeniería Civil",
+    "DOB": "2001-02-12",
+    "faculty": "Ingeniería",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-1",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-2",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "16:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025047",
+    "name": "Maria",
+    "surname": "Montero",
+    "major": "Arquitectura",
+    "DOB": "1999-08-02",
+    "faculty": "Arquitectura",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-2",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-3",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      },
+      {
+        "identifier": "PRO201",
+        "group": "G-2",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025048",
+    "name": "Isabel",
+    "surname": "Marin",
+    "major": "Medicina",
+    "DOB": "1999-03-08",
+    "faculty": "Medicina",
+    "subjects": [
+      {
+        "identifier": "ANA101",
+        "group": "G-2",
+        "name": "Anatomía",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      },
+      {
+        "identifier": "PAT301",
+        "group": "G-2",
+        "name": "Patología",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025049",
+    "name": "Teresa",
+    "surname": "Lopez",
+    "major": "Diseño Gráfico",
+    "DOB": "2001-10-14",
+    "faculty": "Artes",
+    "subjects": [
+      {
+        "identifier": "PRO201",
+        "group": "G-3",
+        "name": "Programación",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      },
+      {
+        "identifier": "SIS501",
+        "group": "G-3",
+        "name": "Sistemas Distribuidos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "12:00"
+        }
+      },
+      {
+        "identifier": "MAT101",
+        "group": "G-1",
+        "name": "Matemáticas Discretas",
+        "schedule": {
+          "startTime": "09:00",
+          "endTime": "10:00"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025050",
+    "name": "Fernando",
+    "surname": "Herrera",
+    "major": "Química",
+    "DOB": "1999-05-03",
+    "faculty": "Ciencias",
+    "subjects": [
+      {
+        "identifier": "ALG301",
+        "group": "G-3",
+        "name": "Algoritmos",
+        "schedule": {
+          "startTime": "07:00",
+          "endTime": "08:00"
+        }
+      },
+      {
+        "identifier": "BD401",
+        "group": "G-2",
+        "name": "Bases de Datos",
+        "schedule": {
+          "startTime": "11:00",
+          "endTime": "13:00"
+        }
+      }
+    ]
+  }
+]
